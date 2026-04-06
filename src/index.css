@@ -6,7 +6,7 @@
 :root {
   --pm-primary: #14B8A6;
   --pm-accent: #FB7185;
-  --pm-background: #3B82F6;
+  --pm-background: #22C55E;
   --pm-text: #1E293B;
   --pm-radius: 30px;
 }
@@ -18,7 +18,7 @@ html {
 
 body {
   margin: 0;
-  background-color: #3B82F6;
+  background-color: #22C55E;
   color: #1E293B;
   font-family: 'Inter', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
