@@ -23,7 +23,7 @@ interface SitterCardProps {
 export default function SitterCard({
   name,
   initials,
-  avatarColor = '#14B8A6',
+  avatarColor = '#F97316',
   rating,
   reviewCount,
   location,

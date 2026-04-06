@@ -4,7 +4,7 @@
 
 /* ─── Design Tokens ─── */
 :root {
-  --pm-primary: #14B8A6;
+  --pm-primary: #F97316;
   --pm-accent: #FB7185;
   --pm-background: #EF4444;
   --pm-text: #1E293B;
@@ -32,18 +32,18 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ─── Selection ─── */
 ::selection {
-  background-color: rgba(20, 184, 166, 0.2);
+  background-color: rgba(249, 115, 22, 0.2);
   color: #1E293B;
 }
 
 ::-moz-selection {
-  background-color: rgba(20, 184, 166, 0.2);
+  background-color: rgba(249, 115, 22, 0.2);
   color: #1E293B;
 }
 
 /* ─── Focus Ring ─── */
 *:focus-visible {
-  outline: 2px solid #14B8A6;
+  outline: 2px solid #F97316;
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -59,20 +59,20 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-thumb {
-  background-color: rgba(20, 184, 166, 0.25);
+  background-color: rgba(249, 115, 22, 0.25);
   border-radius: 9999px;
   border: 2px solid transparent;
   background-clip: content-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(20, 184, 166, 0.45);
+  background-color: rgba(249, 115, 22, 0.45);
 }
 
 /* Firefox scrollbar */
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(20, 184, 166, 0.25) transparent;
+  scrollbar-color: rgba(249, 115, 22, 0.25) transparent;
 }
 
 /* ─── Utility Classes ─── */

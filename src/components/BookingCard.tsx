@@ -27,7 +27,7 @@ const statusVariant: Record<BookingStatus, 'primary' | 'accent' | 'neutral'> = {
 export default function BookingCard({
   sitterName,
   sitterInitials,
-  sitterAvatarColor = '#14B8A6',
+  sitterAvatarColor = '#F97316',
   dateRange,
   serviceType,
   status,
