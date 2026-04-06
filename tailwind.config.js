@@ -30,7 +30,7 @@ export default {
           500: '#F43F5E',
           600: '#E11D48',
         },
-        background: '#22C55E',
+        background: '#7C3AED',
         surface: '#FFF8F3',
         text: {
           DEFAULT: '#1E293B',
