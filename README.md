@@ -1,6 +1,6 @@
 # PawMatch - AI-powered app matching dog owners with trusted pet sitters based on breed, temperament, and location
 
-> Built with [StoryLab](https://storylabhq.com) — AI-powered application builder
+> Built with [StoryLab](https://story-lab.ai) — AI-powered application builder
 
 ## About
 
